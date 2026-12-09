@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python Code Explorer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<button id="menuBtn" aria-label="Open menu">☰</button>
+<aside id="sidebar">
+  <h2>🐍 Code Explorer</h2>
+  <input id="search" type="search" placeholder="Search a function or word...">
+  <nav id="nav"></nav>
+  <div class="small" id="doneCount"></div>
+</aside>
+<main>
+  <header class="hero">
+    <span class="blob b1"></span><span class="blob b2"></span>
+    <h1>Understand Python, One Step at a Time</h1>
+    <p>Explore the code, understand every function, and discover how everything works.</p>
+    <div class="chips"><span>Beginner Friendly</span><span>Step-by-Step Explanation</span><span>Interactive Learning</span></div>
+    <a class="cta" href="#overview">Start exploring</a>
+  </header>
+
+  <section id="overview" class="card">
+    <h2>Project Overview</h2>
+    <div class="grid">
+      <div><h3>What is this project?</h3><p>It is a game called <b>Memory Match</b>. You flip cards with animal pictures and look for pairs.</p></div>
+      <div><h3>What does it do?</h3><p>You can play alone, or play against the computer. There are two levels: Easy (8 cards) and Hard (16 cards).</p></div>
+      <div><h3>Main features</h3><p>Pretty card art, flip animation, sounds, music, a timer, star rating, and a computer player with a memory.</p></div>
+      <div><h3>Libraries used</h3><p><b>tkinter</b> (windows), <b>pygame</b> (sound), <b>PIL / Pillow</b> (images), plus <b>os, random, sys, time</b>.</p></div>
+      <div class="wide"><h3>How does it work?</h3><p>The program builds card pictures, shows a menu, deals shuffled cards, reacts to clicks, checks if two cards match, and lets the computer take turns.</p></div>
+    </div>
+  </section>
+
+  <h2 class="title" id="explore">Explore the Code</h2>
+  <div id="sections"></div>
+
+  <section id="functions" class="card"><h2>Functions Explained</h2><div id="funcs"></div></section>
+  <section id="classes" class="card"><h2>Classes and Objects</h2><div id="classBox"></div></section>
+  <section id="flow" class="card"><h2>How Everything Works Together</h2><p class="small">Click a box to see what it does.</p><div id="flowchart"></div><p id="flowInfo" class="info">Pick a box above.</p></section>
+  <section id="execution" class="card"><h2>Program Execution Flow</h2><ol id="execList"></ol></section>
+  <section id="concepts" class="card"><h2>Important Python Concepts</h2><div class="grid" id="conceptGrid"></div></section>
+  <section id="quiz" class="card"><h2>Test Your Understanding</h2><div id="quizBox"></div><p id="score" class="info"></p></section>
+</main>
+<button id="topBtn" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
